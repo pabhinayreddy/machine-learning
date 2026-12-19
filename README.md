@@ -14,9 +14,3 @@
    # (If you don't have a requirements.txt yet, install manually: pip install streamlit + your ML libraries)
    # Run the Streamlit app
    streamlit run app.py
-
-
-
-
-
-
